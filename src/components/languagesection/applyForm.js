@@ -44,7 +44,7 @@ export default function ApplyForm({ language = '' }) {
     })
       .then((response) => response.json())
       .then(() => {
-        setMessage('You have been added successfully');
+        setMessage('Your request has been received. Our representative will contact your shortly.');
         setLoading(false);
         reset(); // Reset the form after submission
       })
